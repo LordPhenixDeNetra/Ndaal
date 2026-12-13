@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797096624521,
+  "lastUpdate": 1797180506523,
   "repoUrl": "https://github.com/LordPhenixDeNetra/Ndaal",
   "entries": {
     "micro": [
@@ -2973,6 +2973,70 @@ window.BENCHMARK_DATA = {
             "name": "wal/decode",
             "value": 418936,
             "range": "± 2823",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]",
+            "email": "49699333+dependabot[bot]@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "THIOR",
+            "username": "NetraDevLPDN",
+            "email": "144937204+NetraDevLPDN@users.noreply.github.com"
+          },
+          "id": "c0067888da62c1a120a34b7ecabf0d1f84a88f22",
+          "message": "build(deps): Bump clap from 4.6.7 to 4.6.9\n\nBumps [clap](https://github.com/clap-rs/clap) from 4.6.7 to 4.6.9.\n- [Release notes](https://github.com/clap-rs/clap/releases)\n- [Changelog](https://github.com/clap-rs/clap/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/clap-rs/clap/compare/clap_complete-v4.6.7...clap_complete-v4.6.9)\n\n---\nupdated-dependencies:\n- dependency-name: clap\n  dependency-version: 4.6.9\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-11-24T21:05:59Z",
+          "url": "https://github.com/LordPhenixDeNetra/Ndaal/commit/c0067888da62c1a120a34b7ecabf0d1f84a88f22"
+        },
+        "date": 1797180505695,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "varint/encode",
+            "value": 7648,
+            "range": "± 162",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "varint/decode",
+            "value": 7613,
+            "range": "± 62",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "crockford/decode",
+            "value": 212934,
+            "range": "± 508",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "runtime/round_trip",
+            "value": 1921,
+            "range": "± 2",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "wal/append",
+            "value": 35492968,
+            "range": "± 1987443",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "wal/encode",
+            "value": 657920,
+            "range": "± 4963",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "wal/decode",
+            "value": 712005,
+            "range": "± 13029",
             "unit": "ns/iter"
           }
         ]
