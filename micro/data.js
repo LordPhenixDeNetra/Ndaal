@@ -1,5 +1,5 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1797584359122,
+  "lastUpdate": 1797669960660,
   "repoUrl": "https://github.com/LordPhenixDeNetra/Ndaal",
   "entries": {
     "micro": [
@@ -3357,6 +3357,70 @@ window.BENCHMARK_DATA = {
             "name": "wal/decode",
             "value": 584744,
             "range": "± 19255",
+            "unit": "ns/iter"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]",
+            "email": "49699333+dependabot[bot]@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "MOUSSA THIOR",
+            "username": "LordPhenixDeNetra",
+            "email": "69590712+LordPhenixDeNetra@users.noreply.github.com"
+          },
+          "id": "d8565bb0ff3a8aa4104a2182605aeafd1d71212d",
+          "message": "build(deps): Bump serde_json from 1.0.154 to 1.0.157\n\nBumps [serde_json](https://github.com/serde-rs/json) from 1.0.154 to 1.0.157.\n- [Release notes](https://github.com/serde-rs/json/releases)\n- [Commits](https://github.com/serde-rs/json/compare/v1.0.154...v1.0.157)\n\n---\nupdated-dependencies:\n- dependency-name: serde_json\n  dependency-version: 1.0.157\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>",
+          "timestamp": "2026-12-15T21:04:54Z",
+          "url": "https://github.com/LordPhenixDeNetra/Ndaal/commit/d8565bb0ff3a8aa4104a2182605aeafd1d71212d"
+        },
+        "date": 1797669959873,
+        "tool": "cargo",
+        "benches": [
+          {
+            "name": "varint/encode",
+            "value": 3880,
+            "range": "± 120",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "varint/decode",
+            "value": 4730,
+            "range": "± 188",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "crockford/decode",
+            "value": 181361,
+            "range": "± 3384",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "runtime/round_trip",
+            "value": 1310,
+            "range": "± 18",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "wal/append",
+            "value": 78399386,
+            "range": "± 2083354",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "wal/encode",
+            "value": 376402,
+            "range": "± 11027",
+            "unit": "ns/iter"
+          },
+          {
+            "name": "wal/decode",
+            "value": 407365,
+            "range": "± 2888",
             "unit": "ns/iter"
           }
         ]
